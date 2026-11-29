@@ -1,9 +1,9 @@
 # Dev Companion Assistant
 
-> **All-in-one developer companion: Context-aware greetings, motivational thoughts, dev humor, plus scheduled water, coffee, lunch, and posture wellness reminders.**
+> **Compact, animated developer companion: Context-aware greetings, 6 live themes, workday & wellness rhythm tracking, 25m focus sprints, and guided break/posture tools.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.txt)
-[![Version](https://img.shields.io/badge/Version-1.3.1-brightgreen.svg)]()
+[![Version](https://img.shields.io/badge/Version-1.4.0-brightgreen.svg)]()
 [![Platform](https://img.shields.io/badge/VS%20Code-%5E1.75.0-purple.svg)]()
 [![Offline First](https://img.shields.io/badge/Network-100%25%20Offline-success.svg)]()
 
@@ -22,24 +22,29 @@ Feel free to star the project on GitHub and connect on LinkedIn!
 
 ## ✨ Why DevCompanion?
 
-As developers, we often enter deep flow states for hours without standing up, resting our eyes, or drinking water. **DevCompanion** acts as your caring personal co-pilot right inside Visual Studio Code:
+As developers, we often enter deep flow states for hours without standing up, resting our eyes, or drinking water. **DevCompanion** acts as your compact, non-intrusive wellness & focus co-pilot inside Visual Studio Code:
 
-1. **Smart Context-Aware Greetings**: Personalized greetings based on your local clock (Morning ☀️, Afternoon 🌤️, Evening 🌆, Late Night 🌙, and Weekend Warrior 💻).
-2. **Hydration Reminders (Water Breaks)**: Periodically reminds you to drink water (every 45 mins) and tracks your daily glasses goal (8 glasses / 2 Liters).
-3. **Coffee & Tea Breaks**: Encourages taking a short 5-minute break after 90 minutes of continuous coding.
-4. **Lunch Reminder**: Alerts you at lunch hour (default `13:00`) so you never skip meals while debugging.
-5. **Ergonomic Posture & Eye Checks**: Prompts you every 30 minutes with the 20-20-20 eye rest rule, shoulder squeezes, and gentle neck rolls.
-6. **Daily Motivational Thoughts & Dev Humor**: Curated quotes and clean developer jokes to brighten your workday.
-7. **Personalized Name Onboarding**: Asks for your name on first install and greets you personally. Change your name anytime with a single click.
+1. **Compact Animated Card & 6 Live Themes**: Switch between **Aurora**, **Cyber**, **Sunset**, **Frost**, **Matcha**, and **Midnight** directly on the card, or use Time-of-Day `auto` theming.
+2. **Workday Progress & #1 Priority Pin**: Track your shift progress (`workingHoursStart` → `workingHoursEnd`), workspace/Git branch context, and set one daily priority pin.
+3. **2×2 Wellness Rhythm Hub**: Quick `+1` hydration logging (with daily streaks & goal confetti), live break/posture countdowns, and scheduled lunch reminders.
+4. **25m Focus Sprint & 1h Do Not Disturb**: Run a live status-bar focus timer (`🎯`) or mute reminder popups for 1 hour (`🔕`).
+5. **Guided Break & Reset Tools**: Includes a **Box Breathing** orb (`🫧 Breathe`) on the Break card, plus a **20-20-20** eye-rest countdown ring and interactive stretch check-offs on the Posture card.
+6. **End-of-Day Wrap-Up & Idle Reset**: Weekday EOD summary card at `workingHoursEnd`, weekly recap on Mondays/Fridays, and automatic timer reset after 10+ minutes away.
 
 ---
 
-## 🚀 Quick Start & Usage
+## 🚀 Quick Start & Shortcuts
 
-1. Open VS Code — DevCompanion automatically welcomes you with your daily dashboard.
-2. Click the status bar icon in the bottom right corner (`💧 0/8 | ☕ 90m`) to open the DevCompanion dashboard anytime.
-3. Access commands via Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`):
+1. Open VS Code — DevCompanion greets you with a compact, animated card.
+2. Click the status bar item (`☀️ 0/8💧 · 90m☕`) anytime to open the card.
+3. **Keyboard Shortcuts**:
+   - `Ctrl+Alt+G` (`Cmd+Alt+G`): Show Greeting & Wellness Card
+   - `Ctrl+Alt+W` (`Cmd+Alt+W`): Quick Log +1 Glass of Water 💧
+   - `Ctrl+Alt+F` (`Cmd+Alt+F`): Toggle 25m Focus Sprint 🎯
+4. **Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)**:
    - `DevCompanion: Show Dashboard & Greeting`
+   - `DevCompanion: Quick Log +1 Water 💧`
+   - `DevCompanion: Toggle 25m Focus Sprint 🎯`
    - `DevCompanion: Log Glass of Water 💧`
    - `DevCompanion: Start Coffee/Tea Break ☕`
    - `DevCompanion: Quick Ergonomic Stretch Guide 🧘`
@@ -55,17 +60,20 @@ Customize all behavior in **Settings (`Ctrl+,`) → Extensions → DevCompanion*
 | Setting | Default | Description |
 | :--- | :--- | :--- |
 | `smartGreeting.name` | `"Avi"` | Your name for personalized greetings and health alerts. |
-| `smartGreeting.displayStyle` | `"floatingCard"` | Modal card or standard toast notification. |
+| `smartGreeting.theme` | `"auto"` | Card theme (`auto`, `aurora`, `cyber`, `sunset`, `frost`, `zen`, `midnight`). |
+| `smartGreeting.displayStyle` | `"floatingCard"` | Modal card, standard toast notification, or both. |
 | `smartGreeting.autoCloseSeconds` | `45` | Auto-dismiss duration in seconds (0 = keep open). |
+| `smartGreeting.workingHoursStart` | `"09:00"` | Workday start time (24-hr `HH:mm`). |
+| `smartGreeting.workingHoursEnd` | `"18:00"` | Workday end time (24-hr `HH:mm`). |
 | `smartGreeting.waterReminder` | `true` | Enable periodic water hydration alerts. |
-| `smartGreeting.waterIntervalMinutes`| `45` | Minutes between hydration alerts. |
+| `smartGreeting.waterIntervalMinutes` | `45` | Minutes between hydration alerts. |
 | `smartGreeting.waterDailyGoal` | `8` | Target glasses of water per day. |
 | `smartGreeting.coffeeReminder` | `true` | Enable coffee & tea break alerts. |
-| `smartGreeting.coffeeIntervalMinutes`| `90` | Minutes between coffee break alerts. |
+| `smartGreeting.coffeeIntervalMinutes` | `90` | Minutes between coffee break alerts. |
 | `smartGreeting.lunchReminder` | `true` | Enable lunch break reminder. |
 | `smartGreeting.lunchTime` | `"13:00"` | Scheduled lunch time in 24-hr format. |
 | `smartGreeting.postureReminder` | `true` | Enable posture & eye rest checks. |
-| `smartGreeting.postureIntervalMinutes`| `30` | Minutes between posture checks. |
+| `smartGreeting.postureIntervalMinutes` | `30` | Minutes between posture checks. |
 
 ---
 

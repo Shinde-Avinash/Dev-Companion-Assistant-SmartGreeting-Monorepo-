@@ -59,7 +59,15 @@ lerna-debug.log*
 
 # Staging directories created during custom packaging
 SmartGreeting_VSCode_VSIX_Staging_*/
+extracted/
+artifacts/extracted/
 .vscode-test/
+.vscode/
+dist/
+out/
+coverage/
+.env
+.env.*
 
 # Packaging temporary files
 *.vsixmanifest.tmp
