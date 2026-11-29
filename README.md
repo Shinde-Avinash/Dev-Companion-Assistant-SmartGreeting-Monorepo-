@@ -1,9 +1,9 @@
 # Dev Companion Assistant (SmartGreeting Monorepo)
 
-> **All-in-one developer companion for Visual Studio Code & Visual Studio (2022/2019): Context-aware greetings, motivational thoughts, dev humor, plus scheduled hydration, coffee, lunch, and ergonomic posture wellness reminders.**
+> **All-in-one developer companion for Visual Studio Code & Visual Studio (2022/2019): Compact, animated context-aware greetings, 6 live themes, workday & wellness rhythm tracking, 25m focus sprints, and guided break/posture tools.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-v1.3.1-blue.svg)](https://marketplace.visualstudio.com/items?itemName=AvinashShinde.dev-companion-assistant)
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-v1.4.0-blue.svg)](https://marketplace.visualstudio.com/items?itemName=AvinashShinde.dev-companion-assistant)
 [![Platform](https://img.shields.io/badge/Platform-VS%20Code%20%7C%20Visual%20Studio-purple.svg)]()
 [![Offline First](https://img.shields.io/badge/Network-100%25%20Offline-success.svg)]()
 
@@ -37,13 +37,13 @@ This repository hosts both flavors of Dev Companion:
 
 ## ✨ Features & Capabilities
 
-1. **Smart Context-Aware Greetings**: Personalized greetings based on your local clock (Morning ☀️, Afternoon 🌤️, Evening 🌆, Late Night 🌙, and Weekend Warrior 💻).
-2. **Hydration Reminders (Water Breaks)**: Periodically reminds you to drink water (every 45 mins) and tracks your daily glasses goal (8 glasses / 2 Liters).
-3. **Coffee & Tea Breaks**: Encourages taking a short 5-minute break after 90 minutes of continuous coding.
-4. **Lunch Reminder**: Alerts you at lunch hour (default `13:00`) so you never skip meals while debugging.
-5. **Ergonomic Posture & Eye Checks**: Prompts you every 30 minutes with the 20-20-20 eye rest rule, shoulder blade squeezes, and gentle neck rolls.
-6. **Daily Motivational Thoughts & Dev Humor**: Curated quotes and clean developer jokes to brighten your workday.
-7. **Personalized Name Onboarding**: Asks for your name on first install and greets you personally. Change your name anytime with a single click.
+1. **Compact Animated Greeting Card & 6 Live Themes**: Frosted glass card with 3D tilt, cursor spotlight, and 6 switchable themes (**Aurora**, **Cyber**, **Sunset**, **Frost**, **Matcha**, **Midnight**) with Time-of-Day `auto` selection.
+2. **Workday Progress & #1 Priority Pin**: Live shift progress bar (`workingHoursStart` → `workingHoursEnd`), workspace/Git branch context, and an editable daily #1 priority pin.
+3. **2×2 Wellness Rhythm Hub**: Inline **💧 Water `+1`** (with daily streak & goal confetti burst), **☕ Break** countdown, **🧘 Posture** countdown, and **🍱 Lunch** schedule.
+4. **25m Focus Sprint & 1h Do Not Disturb**: Start a 25-minute deep-work countdown in the status bar (`🎯`) or mute popups for 1 hour (`🔕`).
+5. **Guided Break & Reset Tools**: Box-breathing orb (`🫧 Breathe`) on the Break card, plus a 20-second **20-20-20** eye-rest ring and interactive stretch check-offs on the Posture card.
+6. **End-of-Day Wrap-Up & Idle Reset**: Weekday EOD summary card at `workingHoursEnd`, weekly recap on Mondays/Fridays, and automatic timer reset when returning from 10+ minutes away.
+7. **Keyboard Shortcuts**: `Ctrl+Alt+G` (Open card), `Ctrl+Alt+W` (Quick log +1 water), `Ctrl+Alt+F` (Toggle 25m Focus).
 8. **100% Offline-First**: Zero external telemetry, zero API keys, and zero cloud hosting required.
 
 ---
@@ -92,6 +92,7 @@ Customize behavior in **Settings (`Ctrl+,`) → Extensions → DevCompanion**:
 | Setting | Default | Description |
 | :--- | :--- | :--- |
 | `smartGreeting.name` | `"Avi"` | Your name for personalized greetings and health alerts. |
+| `smartGreeting.theme` | `"auto"` | Card theme (`auto`, `aurora`, `cyber`, `sunset`, `frost`, `zen`, `midnight`). |
 | `smartGreeting.displayStyle` | `"floatingCard"` | Modal card, standard toast notification, or both. |
 | `smartGreeting.autoCloseSeconds` | `45` | Auto-dismiss duration in seconds (0 = keep open). |
 | `smartGreeting.waterReminder` | `true` | Enable periodic water hydration alerts. |

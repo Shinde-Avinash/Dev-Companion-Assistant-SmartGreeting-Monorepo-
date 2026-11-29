@@ -56,7 +56,7 @@ try {
     $manifestXml = '<?xml version="1.0" encoding="utf-8"?>
 	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
 		<Metadata>
-			<Identity Language="en-US" Id="dev-companion-assistant" Version="1.3.1" Publisher="AvinashShinde"/>
+			<Identity Language="en-US" Id="dev-companion-assistant" Version="1.4.0" Publisher="AvinashShinde"/>
 			<DisplayName>Dev Companion Assistant</DisplayName>
 			<Description xml:space="preserve">All-in-one developer companion: Context-aware greetings, motivational thoughts, dev humor, plus scheduled water, coffee, lunch, and posture wellness reminders.</Description>
 			<Tags>greeting,wellness,water-reminder,coffee-break,lunch-reminder,posture,health,productivity,fluent</Tags>
